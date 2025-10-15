@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StellarTech Catalogue</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Light background */
+        }
+        .product-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-indigo-700">
+                StellarTech
+            </h1>
+            <!-- Search Bar (Mobile Hidden, Desktop Visible) -->
+            <div class="hidden md:block w-1/3">
+                <input type="text" placeholder="Search products..." class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 transition duration-150">
+            </div>
+            <nav>
+                <button class="text-indigo-600 hover:text-indigo-800 font-medium p-2 rounded-lg transition duration-150 md:hidden">
+                    <!-- Search Icon (for mobile) -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </button>
+                <a href="#" class="text-gray-600 hover:text-indigo-600 font-medium ml-4 hidden sm:inline-block">Categories</a>
+                <a href="#" class="bg-indigo-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-indigo-700 ml-4 transition duration-150">Cart (0)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- Hero/Featured Product Section -->
+        <section class="mb-12 bg-indigo-600 text-white p-8 rounded-xl shadow-lg md:flex items-center justify-between">
+            <div class="md:w-1/2 mb-6 md:mb-0">
+                <h2 class="text-4xl font-bold mb-3">Featured: The Nebula 5000</h2>
+                <p class="text-indigo-100 mb-6">Experience next-level performance with our fastest gaming laptop yet. Limited stock available!</p>
+                <button class="bg-white text-indigo-700 font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition duration-200 shadow-md">
+                    Shop Now
+                </button>
+            </div>
+            <div class="md:w-1/3">
+                <!-- Placeholder Image for Featured Product -->
+                <img src="https://placehold.co/400x250/6366f1/ffffff?text=Nebula+5000"
+                     alt="Featured Laptop"
+                     class="w-full h-auto rounded-lg shadow-2xl object-cover">
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section>
+            <h2 class="text-3xl font-bold mb-6 text-gray-700 border-b pb-2">All Products</h2>
+
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Mock Product Card 1: Nova Earbuds -->
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/374151/ffffff?text=Nova+Earbuds"
+                         alt="Nova Earbuds"
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/374151/ffffff?text=Product+Image+Error';"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Nova Wireless Earbuds</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Crystal clear audio with 30-hour battery life. Perfect for travel.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$99.99</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mock Product Card 2: Chroma Keyboard -->
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/ef4444/ffffff?text=Chroma+Keyboard"
+                         alt="Chroma Keyboard"
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/ef4444/ffffff?text=Product+Image+Error';"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Chroma Mechanical Keyboard</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Tactile switches and customizable RGB lighting for gamers.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$149.99</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mock Product Card 3: Aura Monitor -->
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/10b981/ffffff?text=Aura+Monitor"
+                         alt="Aura Monitor"
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/10b981/ffffff?text=Product+Image+Error';"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Aura 4K Curved Monitor</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Immersive 32-inch display with a 144Hz refresh rate for pros.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$499.00</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mock Product Card 4: Quantum Drive -->
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/fbbf24/333333?text=Quantum+Drive"
+                         alt="Quantum Drive"
+                         onerror="this.onerror=null;this.src='https://placehold.co/600x400/fbbf24/333333?text=Product+Image+Error';"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Quantum 2TB External SSD</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Blazing fast portable storage for large files and backups.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$189.50</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Repeat for more products (You would generate these dynamically) -->
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/3b82f6/ffffff?text=Zenith+Watch"
+                         alt="Zenith Smartwatch"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Zenith Smart Watch</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Fitness tracking and notifications on your wrist.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$249.00</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Atlas+Mouse"
+                         alt="Atlas Gaming Mouse"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Atlas Gaming Mouse</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Ultra-lightweight design with adjustable DPI.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$79.99</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/f97316/ffffff?text=Echo+Speaker"
+                         alt="Echo Smart Speaker"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Echo Smart Speaker</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Voice-activated speaker with premium sound quality.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$129.99</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white p-4 rounded-xl shadow-lg border border-gray-100 flex flex-col">
+                    <img src="https://placehold.co/600x400/84cc16/ffffff?text=Flow+Tablet"
+                         alt="Flow Productivity Tablet"
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold mb-2 truncate">Flow Productivity Tablet</h3>
+                    <p class="text-gray-500 text-sm mb-3 flex-grow">Lightweight tablet designed for creative professionals.</p>
+                    <div class="flex justify-between items-center mt-auto pt-2">
+                        <span class="text-2xl font-bold text-indigo-700">$349.99</span>
+                        <button class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 text-sm transition duration-150">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm text-gray-400">&copy; 2025 StellarTech Catalogue. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to demonstrate button interaction (prevents page jump for Add to Cart)
+        document.addEventListener('DOMContentLoaded', () => {
+            const buttons = document.querySelectorAll('.product-card button');
+            buttons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    // In a real app, this is where you'd add the item to a cart state
+                    console.log('Item added to cart:', e.target.closest('.product-card').querySelector('h3').textContent);
+
+                    // Replace the button text momentarily to confirm action
+                    const originalText = button.textContent;
+                    button.textContent = 'Added!';
+                    button.disabled = true;
+
+                    // Revert after 1 second
+                    setTimeout(() => {
+                        button.textContent = originalText;
+                        button.disabled = false;
+                    }, 1000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
